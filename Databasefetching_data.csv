@@ -1,0 +1,21 @@
+ID,Name,Task_Name,Score,Late_Submission,Winner,Total_Marks
+1,Rahul Sharma,Python Basics,85,No,No,100
+2,Amit Kumar,Python Basics,92,No,Yes,100
+3,Priya Singh,Python Basics,70,Yes,No,100
+16,Sahil Agarwal,Python Basics,80,No,No,100
+4,Neha Gupta,Numpy Assignment,88,No,No,100
+5,Rohan Verma,Numpy Assignment,95,No,Yes,100
+6,Anjali Yadav,Numpy Assignment,76,Yes,No,100
+17,Ankit Malhotra,Numpy Assignment,83,No,No,100
+7,Vikas Mishra,Pandas Project,84,No,No,100
+8,Sneha Patel,Pandas Project,90,No,Yes,100
+9,Arjun Joshi,Pandas Project,67,Yes,No,100
+18,Simran Kaur,Pandas Project,91,No,Yes,100
+10,Pooja Saxena,Data Visualization,81,No,No,100
+11,Karan Jain,Data Visualization,94,No,Yes,100
+12,Meera Kapoor,Data Visualization,78,No,No,100
+19,Deepak Chauhan,Data Visualization,74,Yes,No,100
+13,Aditya Shukla,Machine Learning,86,No,No,100
+14,Nisha Pandey,Machine Learning,89,No,Yes,100
+15,Ritika Roy,Machine Learning,72,Yes,No,100
+20,Kavya Reddy,Machine Learning,88,No,No,100
